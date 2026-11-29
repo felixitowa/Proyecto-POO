@@ -1,0 +1,6 @@
+# Archivos generados al compilar (NetBeans / ejecutar.bat)
+build/
+dist/
+out/
+nbproject/private/
+*.class
